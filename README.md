@@ -7,10 +7,11 @@
 
 ---
 
-### 🚀 Current Focus
+### 🚀 Active Projects & Highlights
 
-* 📦 **Logistics Management App** — tracking shipments, routes & delivery workflows.
-* 🌐 **Horizon Social Network** — cross-platform university app built with Flutter & Firebase.
+* 🌐 **Horizon Social Network** (`ghassenellili/Horizon-social-network`) — Cross-platform university social network built with **Flutter** & **Firebase** (actively in development).
+* 📦 **Logistics Management App** — Tracking shipments, routes & delivery workflows.
+* 📂 **27 Public Repositories** — Covering mobile apps, DevOps/CI-CD pipelines, software architecture, and embedded/IoT prototypes.
 
 ---
 
