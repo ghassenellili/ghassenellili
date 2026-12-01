@@ -1,31 +1,17 @@
 <div align="center">
 
-<!-- Animated SVG Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:02569B,100:0EA5E9&height=180&section=header&text=Ghassen%20Ellili&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Mobile%20%26%20Software%20Developer%20%7C%20Flutter%20%C2%B7%20Firebase%20%C2%B7%20DevOps%20%7C%20IoT&descAlignY=60&descSize=17" alt="Ghassen Ellili Banner" />
-
-<!-- Typing Animation -->
+<!-- Typing Animation (Working) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=680&lines=Building+cross-platform+Flutter+%26+Firebase+apps;Automating+CI%2FCD+%26+DevSecOps+pipelines;Crafting+embedded+IoT+%26+aquaculture+systems;M1+G%C3%A9nie+Logiciel+%26+DevOps+%40+Horizon+University" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&lines=Hi+%F0%9F%91%8B%2C+I'm+Ghassen+Ellili;Mobile+%26+Software+Developer+(Flutter+%C2%B7+DevOps);Building+Cross-Platform+Apps+%26+Embedded+IoT+Systems" alt="Ghassen Ellili" />
 </a>
 
 <br />
 
-<!-- Quick Profile & Activity Badges -->
-<a href="https://github.com/ghassenellili">
-  <img src="https://img.shields.io/badge/Location-Tunisia%20%F0%9F%87%B9%F0%9F%87%B3-0F172A?style=for-the-badge&logo=google-maps&logoColor=38BDF8" alt="Tunisia" />
-</a>
-<a href="https://github.com/ghassenellili?tab=repositories">
-  <img src="https://img.shields.io/badge/Public%20Repos-27-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="27 Public Repositories" />
-</a>
+<!-- Profile Badges -->
+<img src="https://img.shields.io/badge/Location-Tunisia-0F172A?style=for-the-badge&logo=google-maps&logoColor=38BDF8" alt="Tunisia" />
+<img src="https://img.shields.io/badge/Public%20Repos-27-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="27 Public Repositories" />
 <img src="https://img.shields.io/badge/Contributions%20(1Y)-101-0F172A?style=for-the-badge&logo=git&logoColor=22C55E" alt="101 Contributions" />
-<img src="https://img.shields.io/badge/Focus-Flutter%20%26%20DevOps-0F172A?style=for-the-badge&logo=flutter&logoColor=38BDF8" alt="Flutter and DevOps" />
-
-<br /><br />
-
-<!-- GitHub Trophies -->
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=ghassenellili&theme=nord&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" />
-</a>
+<img src="https://img.shields.io/badge/M1-G%C3%A9nie%20Logiciel%20%26%20DevOps-0F172A?style=for-the-badge&logo=gitbook&logoColor=38BDF8" alt="M1 Génie Logiciel & DevOps" />
 
 </div>
 
@@ -33,43 +19,18 @@
 
 ## 🚀 Featured Work & Active Builds
 
-<table>
-  <thead>
-    <tr>
-      <th width="34%">Project</th>
-      <th width="44%">What It Does</th>
-      <th width="22%">Stack</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>🌐 Horizon Social Network</strong><br/><sub><code>ghassenellili/Horizon-social-network</code></sub></td>
-      <td>Multi-platform university social network (web &amp; mobile) with authentication, role-based profiles, real-time feed, and Spark-tier image optimization.</td>
-      <td><code>Flutter</code> <code>Dart</code><br/><code>Firebase</code> <code>GitHub Actions</code></td>
-    </tr>
-    <tr>
-      <td><strong>📦 Logistics Management App</strong><br/><sub>Active Build</sub></td>
-      <td>Streamlines shipment tracking, delivery routes, and operational workflows with clear status visibility across mobile and web.</td>
-      <td><code>Flutter</code> <code>Firebase</code><br/><code>REST / Cloud</code></td>
-    </tr>
-    <tr>
-      <td><strong>🐟 Aquaculture IoT &amp; Vision</strong><br/><sub>SmartAquaFarm &amp; Cage Monitoring</sub></td>
-      <td>Water-quality telemetry (pH, dissolved oxygen, temperature), underwater surveillance, and ML-assisted fish disease &amp; object detection.</td>
-      <td><code>Raspberry Pi</code> <code>ESP32</code><br/><code>Python</code> <code>LoRa</code></td>
-    </tr>
-    <tr>
-      <td><strong>🛡️ DevSecOps &amp; QA Pipelines</strong><br/><sub>Engineering Workflow</sub></td>
-      <td>Automated build, static analysis, secret scanning, container security, and test workflows enforcing clean branches and reliable releases.</td>
-      <td><code>GitHub Actions</code> <code>Jenkins</code><br/><code>Docker</code> <code>SonarQube</code></td>
-    </tr>
-  </tbody>
-</table>
+| Project | Summary | Core Stack |
+| :--- | :--- | :--- |
+| **🌐 Horizon Social Network** (`ghassenellili/Horizon-social-network`) | Multi-platform university social network (web & mobile) with authentication, role profiles, real-time feed, and Spark-tier image optimization. | `Flutter` `Dart` `Firebase` `GitHub Actions` |
+| **📦 Logistics Management App** | Shipment tracking, delivery routes, and operational workflow management across mobile and web. | `Flutter` `Firebase` `Cloud` |
+| **🐟 Aquaculture IoT & Vision** | Water-quality telemetry (pH, dissolved oxygen, temperature), underwater cage monitoring, and ML-assisted fish disease & object detection. | `Raspberry Pi` `ESP32` `Python` `LoRa` |
+| **🛡️ DevSecOps & QA Pipelines** | Automated build, code quality, secret scanning, container security, and automated test workflows. | `GitHub Actions` `Jenkins` `Docker` `SonarQube` |
 
 ---
 
 ## 🛠 Tech Stack & Tooling
 
-### 📱 Mobile, Frontend & UI
+### 📱 Mobile & Frontend
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
@@ -79,7 +40,7 @@
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
 
-### ⚙️ Backend, APIs & Databases
+### ⚙️ Backend & Databases
 <p>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
@@ -115,18 +76,17 @@
 
 ---
 
-## 📊 GitHub Analytics & Activity
+## 📊 GitHub Snapshot
 
 <div align="center">
 
-<!-- Stats without rank badge + Top Languages -->
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ghassenellili&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&include_all_commits=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E6EDF3" alt="Ghassen Ellili GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghassenellili&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3" alt="Top Languages" />
-
-<br /><br />
-
-<!-- Contribution Graph -->
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ghassenellili&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=E6EDF3&area=true&area_color=02569B&hide_border=true&custom_title=Contribution%20Activity%20Graph" alt="Contribution Activity Graph" />
+<a href="https://github.com/ghassenellili?tab=repositories">
+  <img src="https://img.shields.io/github/followers/ghassenellili?label=Followers&style=for-the-badge&color=02569B&logo=github" alt="Followers" />
+</a>
+<a href="https://github.com/ghassenellili?tab=repositories">
+  <img src="https://img.shields.io/github/stars/ghassenellili?affiliations=OWNER%2CCOLLABORATOR&label=Total%20Stars&style=for-the-badge&color=0EA5E9&logo=github" alt="Total Stars" />
+</a>
+<img src="https://img.shields.io/badge/Active%20Year-2026-0F172A?style=for-the-badge&logo=calendar&logoColor=38BDF8" alt="Active Year 2026" />
 
 </div>
 
@@ -143,10 +103,4 @@
   <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-</div>
-
-<br />
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:02569B,100:0F172A&height=95&section=footer" alt="Footer Wave" />
 </div>
