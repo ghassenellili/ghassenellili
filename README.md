@@ -1,106 +1,25 @@
-<div align="center">
+<!-- Animated Wave Header --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:38BDF8&height=210&section=header&text=Ghassen%20Ellili&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20%E2%80%A2%20DevOps%20%E2%80%A2%20Embedded%20IoT&descAlignY=62&descSize=18" width="100%" /> </p>
 
-<!-- Typing Animation (Working) -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&lines=Hi+%F0%9F%91%8B%2C+I'm+Ghassen+Ellili;Mobile+%26+Software+Developer+(Flutter+%C2%B7+DevOps);Building+Cross-Platform+Apps+%26+Embedded+IoT+Systems" alt="Ghassen Ellili" />
-</a>
+<!-- Animated Typing Intro --> <p align="center"> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Cross-Platform+Apps+with+Flutter+%26+Firebase;Automating+CI%2FCD+%26+DevSecOps+Pipelines;Engineering+IoT+Telemetry+%26+Edge+Vision+Systems;M1+G%C3%A9nie+Logiciel+%26+DevOps+%E2%80%A2+Tunisia" alt="Typing SVG" /> </a> </p>
+
+<!-- Social & Profile Links --> <p align="center"> <a href="https://www.linkedin.com/in/ghassen-ellili-7315a6228/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="https://github.com/ghassenellili" target="_blank"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> </a> <a href="mailto:your.email@example.com"> <img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=0F172A" alt="Email" /> </a> <img src="https://img.shields.io/badge/Tunisia-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location" /> </p>
 
 <br />
 
-<!-- Profile Badges -->
-<img src="https://img.shields.io/badge/Location-Tunisia-0F172A?style=for-the-badge&logo=google-maps&logoColor=38BDF8" alt="Tunisia" />
-<img src="https://img.shields.io/badge/Public%20Repos-27-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="27 Public Repositories" />
-<img src="https://img.shields.io/badge/Contributions%20(1Y)-101-0F172A?style=for-the-badge&logo=git&logoColor=22C55E" alt="101 Contributions" />
-<img src="https://img.shields.io/badge/M1-G%C3%A9nie%20Logiciel%20%26%20DevOps-0F172A?style=for-the-badge&logo=gitbook&logoColor=38BDF8" alt="M1 Génie Logiciel & DevOps" />
+<!-- About Me Terminal Block --> <pre><code>ghassen: role: "Mobile, DevOps & IoT Developer" education: - "M1 Génie Logiciel & DevOps" focus: - "Cross-platform mobile & web architecture (Flutter + Firebase)" - "CI/CD automation, containerization & DevSecOps" - "Underwater IoT telemetry, LoRa & computer vision" currently_building: "Horizon Social Network & Aquaculture IoT Telemetry" </code></pre>
 
-</div>
+🚀 Featured Projects
 
----
+<table> <tr> <td width="50%" valign="top"> <h4>🌐 <a href="https://github.com/ghassenellili/Horizon-social-network">Horizon Social Network</a></h4> <p>Multi-platform university social network (Web & Mobile) with Firebase Auth, role profiles, real-time feed, and Spark-tier image optimization.</p> <p><code>Flutter</code> <code>Dart</code> <code>Firebase</code> <code>GitHub Actions</code></p> </td> <td width="50%" valign="top"> <h4>🐟 Aquaculture IoT & Vision</h4> <p>Underwater water-quality telemetry (pH, dissolved oxygen, temp) with LoRa long-range links and ML-assisted fish disease & object detection.</p> <p><code>Raspberry Pi</code> <code>ESP32</code> <code>Python</code> <code>LoRa</code></p> </td> </tr> <tr> <td width="50%" valign="top"> <h4>📦 Logistics Management App</h4> <p>Cross-platform shipment tracking, delivery routes, and operational workflow management across mobile and web.</p> <p><code>Flutter</code> <code>Firebase</code> <code>Cloud</code></p> </td> <td width="50%" valign="top"> <h4>🛡️ DevSecOps & QA Pipelines</h4> <p>Automated build, code quality, secret scanning, container security, and automated test workflows.</p> <p><code>GitHub Actions</code> <code>Jenkins</code> <code>Docker</code> <code>SonarQube</code></p> </td> </tr> </table>
 
-## 🚀 Featured Work & Active Builds
+⚡ Tech Stack
 
-| Project | Summary | Core Stack |
-| :--- | :--- | :--- |
-| **🌐 Horizon Social Network** (`ghassenellili/Horizon-social-network`) | Multi-platform university social network (web & mobile) with authentication, role profiles, real-time feed, and Spark-tier image optimization. | `Flutter` `Dart` `Firebase` `GitHub Actions` |
-| **📦 Logistics Management App** | Shipment tracking, delivery routes, and operational workflow management across mobile and web. | `Flutter` `Firebase` `Cloud` |
-| **🐟 Aquaculture IoT & Vision** | Water-quality telemetry (pH, dissolved oxygen, temperature), underwater cage monitoring, and ML-assisted fish disease & object detection. | `Raspberry Pi` `ESP32` `Python` `LoRa` |
-| **🛡️ DevSecOps & QA Pipelines** | Automated build, code quality, secret scanning, container security, and automated test workflows. | `GitHub Actions` `Jenkins` `Docker` `SonarQube` |
+<p align="center"> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,nestjs,java,python,php,js,html,css,bootstrap,mysql,sqlite&perline=7" alt="Development Stack" /> </a> </p> <p align="center"> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=git,githubactions,jenkins,docker,linux,kafka,selenium,arduino,raspberrypi,ps&perline=5" alt="DevOps and IoT Stack" /> </a> </p>
 
----
+📊 Live Activity & Metrics
 
-## 🛠 Tech Stack & Tooling
+<p align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=ghassenellili&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" /> </p>
 
-### 📱 Mobile & Frontend
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-</p>
+<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=ghassenellili&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Graph" /> </p>
 
-### ⚙️ Backend & Databases
-<p>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/gRPC-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="gRPC" />
-  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white" alt="Apache Kafka" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-</p>
-
-### 🔄 DevOps, DevSecOps & QA
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube" />
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
-  <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit5" />
-  <img src="https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white" alt="Cucumber" />
-</p>
-
-### 🔌 Embedded Hardware & Creative Tools
-<p>
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white" alt="Photoshop" />
-</p>
-
----
-
-## 📊 GitHub Snapshot
-
-<div align="center">
-
-<a href="https://github.com/ghassenellili?tab=repositories">
-  <img src="https://img.shields.io/github/followers/ghassenellili?label=Followers&style=for-the-badge&color=02569B&logo=github" alt="Followers" />
-</a>
-<a href="https://github.com/ghassenellili?tab=repositories">
-  <img src="https://img.shields.io/github/stars/ghassenellili?affiliations=OWNER%2CCOLLABORATOR&label=Total%20Stars&style=for-the-badge&color=0EA5E9&logo=github" alt="Total Stars" />
-</a>
-<img src="https://img.shields.io/badge/Active%20Year-2026-0F172A?style=for-the-badge&logo=calendar&logoColor=38BDF8" alt="Active Year 2026" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/ghassen-ellili-7315a6228/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/ghassenellili" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-</div>
+<!-- Animated Wave Footer --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0369A1,100:0F172A&height=120&section=footer" width="100%" /> </p>
